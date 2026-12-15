@@ -97,3 +97,15 @@ Hvis du kjøper brukt (eller så god-som-ny) bidrar du også med å nå målet v
 - I 2024 var 8 av 64 gadgets (13%) kjøpt brukt (hvorav 3 outlet-varer)
 
 Når du kjøper brukt sender du fører du det som utgift, på samme måte som annet, kvitteringen i dette tilfelle vil være f. eks et skjermbilde fra Finn-annonsen og Vipps.
+
+### Sky-, hosting- og datasentertjenester
+
+Når Variant kjøper sky-, hosting- eller datasentertjenester, sjekker vi hva leverandøren dokumenterer om:
+
+- Energi: energieffektivitet og andel fornybar energi
+- Overskuddsvarme: om den gjenbrukes, og hvor stor andel som utnyttes
+- Kjøling: kjølebehov og utslipp fra kjølemedier
+- Servere: materialgjenvinning og ombruk av komponenter
+- Natur: påvirkning på naturmangfold og verdifulle arealer når nye datasenter bygges
+
+Vi velger leverandøren og datasenterregionen som dokumenterer dette best, innenfor krav til kvalitet, sikkerhet og pris. For de store skyleverandørene holder det å lese bærekraftsrapporten de allerede publiserer. Vi ber bare om egen dokumentasjon når den ikke finnes offentlig.
